@@ -329,10 +329,10 @@ class OverlayService : Service(), LifecycleOwner, SavedStateRegistryOwner, ViewM
                 if (notificationManager != null && notificationManager.getNotificationChannel(MLCountersApp.OVERLAY_CHANNEL_ID) == null) {
                     val channel = NotificationChannel(
                         MLCountersApp.OVERLAY_CHANNEL_ID,
-                        ""0xBOD4 Overlay"",
+                        "0xBOD4 Overlay",
                         NotificationManager.IMPORTANCE_LOW
                     ).apply {
-                        description = "Shows when ML Helper overlay is active"
+                        description = "Shows when 0xBOD4 overlay is active"
                         setShowBadge(false)
                     }
                     notificationManager.createNotificationChannel(channel)
