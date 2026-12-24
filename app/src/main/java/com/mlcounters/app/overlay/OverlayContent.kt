@@ -203,7 +203,7 @@ private fun CollapsedOverlayView(
                 fontSize = 16.sp
             )
             Text(
-                text = if (enemyHeroes.isNotEmpty()) "${enemyHeroes.size}/5" else "SCAN",
+                text = if (enemyHeroes.isNotEmpty()) "${enemyHeroes.size}/5" else "AI PRO",
                 color = if (enemyHeroes.isNotEmpty()) AccentPink else TextMuted,
                 fontSize = 9.sp,
                 fontWeight = FontWeight.Bold
