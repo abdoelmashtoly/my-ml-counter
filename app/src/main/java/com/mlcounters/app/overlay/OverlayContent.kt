@@ -165,7 +165,7 @@ private fun CollapsedOverlayView(
                 detectDragGestures(
                     onDragStart = { totalDrag = 0f },
                     onDragEnd = {
-                        if (totalDrag < 12f) {
+                        if (totalDrag < 100f) {
                             onExpandClicked()
                         }
                     },
