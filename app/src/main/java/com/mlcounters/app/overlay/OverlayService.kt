@@ -329,7 +329,7 @@ class OverlayService : Service(), LifecycleOwner, SavedStateRegistryOwner, ViewM
                 if (notificationManager != null && notificationManager.getNotificationChannel(MLCountersApp.OVERLAY_CHANNEL_ID) == null) {
                     val channel = NotificationChannel(
                         MLCountersApp.OVERLAY_CHANNEL_ID,
-                        "ML Helper Overlay",
+                        ""0xBOD4 Overlay"",
                         NotificationManager.IMPORTANCE_LOW
                     ).apply {
                         description = "Shows when ML Helper overlay is active"
@@ -351,7 +351,7 @@ class OverlayService : Service(), LifecycleOwner, SavedStateRegistryOwner, ViewM
 
             val notification: Notification = NotificationCompat.Builder(this, MLCountersApp.OVERLAY_CHANNEL_ID)
                 .setContentTitle(getString(R.string.notification_channel_name))
-                .setContentText("ML Helper floating overlay is active")
+                .setContentText("0xBOD4 floating overlay is active")
                 .setSmallIcon(android.R.drawable.ic_dialog_info)
                 .setOngoing(true)
                 .addAction(android.R.drawable.ic_menu_close_clear_cancel, "Close Overlay", stopPendingIntent)
