@@ -197,7 +197,7 @@ private fun CollapsedOverlayView(
             verticalArrangement = Arrangement.Center
         ) {
             Text(
-                text = "ML",
+                text = "0xBOD4",
                 color = AccentCyan,
                 fontWeight = FontWeight.Black,
                 fontSize = 16.sp
